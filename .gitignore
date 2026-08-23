@@ -1,3 +1,50 @@
+# ============================================================
+# Xcode
+# ============================================================
+
+# Xcode user-specific data
+*.xcuserstate
+*.xcscmblueprint
+xcuserdata/
+*.xcuserdatad/
+
+# Xcode build products
+DerivedData/
+build/
+Build/
+*.build/
+
+# Xcode archives
+*.xcarchive/
+
+# Xcode workspace user data
+*.xcworkspace/xcuserdata/
+*.xcworkspace/xcshareddata/
+
+# Xcode project user data
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# ============================================================
+# macOS
+# ============================================================
+
+# Finder metadata
+.DS_Store
+
+# AppleDouble files
+._*
+
+# Spotlight
+.Spotlight-V100
+
+# Trash
+.Trashes
+
+# ============================================================
+# C / C++ Build Files
+# ============================================================
+
 # Prerequisites
 *.d
 
@@ -22,7 +69,7 @@
 *.la
 *.lo
 
-# Shared objects (inc. Windows DLLs)
+# Shared objects / Dynamic libraries
 *.dll
 *.so
 *.so.*
@@ -42,7 +89,13 @@
 *.idb
 *.pdb
 
+# Debug information
+*.dwo
+
+# ============================================================
 # Kernel Module Compile Results
+# ============================================================
+
 *.mod*
 *.cmd
 .tmp_versions/
@@ -51,5 +104,31 @@ Module.symvers
 Mkfile.old
 dkms.conf
 
-# debug information files
-*.dwo
+# ============================================================
+# CMake (if used)
+# ============================================================
+
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+CTestTestfile.cmake
+_install/
+
+# ============================================================
+# Build Systems
+# ============================================================
+
+# Ninja
+.ninja_deps
+.ninja_log
+
+# ============================================================
+# Temporary / Backup Files
+# ============================================================
+
+*.tmp
+*.temp
+*.bak
+*~
