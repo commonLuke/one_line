@@ -1,0 +1,134 @@
+# ============================================================
+# Xcode
+# ============================================================
+
+# Xcode user-specific data
+*.xcuserstate
+*.xcscmblueprint
+xcuserdata/
+*.xcuserdatad/
+
+# Xcode build products
+DerivedData/
+build/
+Build/
+*.build/
+
+# Xcode archives
+*.xcarchive/
+
+# Xcode workspace user data
+*.xcworkspace/xcuserdata/
+*.xcworkspace/xcshareddata/
+
+# Xcode project user data
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# ============================================================
+# macOS
+# ============================================================
+
+# Finder metadata
+.DS_Store
+
+# AppleDouble files
+._*
+
+# Spotlight
+.Spotlight-V100
+
+# Trash
+.Trashes
+
+# ============================================================
+# C / C++ Build Files
+# ============================================================
+
+# Prerequisites
+*.d
+
+# Object files
+*.o
+*.ko
+*.obj
+*.elf
+
+# Linker output
+*.ilk
+*.map
+*.exp
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Shared objects / Dynamic libraries
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Debug information
+*.dwo
+
+# ============================================================
+# Kernel Module Compile Results
+# ============================================================
+
+*.mod*
+*.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+Mkfile.old
+dkms.conf
+
+# ============================================================
+# CMake (if used)
+# ============================================================
+
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+CTestTestfile.cmake
+_install/
+
+# ============================================================
+# Build Systems
+# ============================================================
+
+# Ninja
+.ninja_deps
+.ninja_log
+
+# ============================================================
+# Temporary / Backup Files
+# ============================================================
+
+*.tmp
+*.temp
+*.bak
+*~
